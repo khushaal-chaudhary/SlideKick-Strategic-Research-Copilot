@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-11-30",
-  "timestamp": "2026-11-30T18:49:38.731517+00:00",
+  "run_date": "2026-12-07",
+  "timestamp": "2026-12-07T18:53:29.864485+00:00",
   "judge_model": "groq/openai/gpt-oss-120b",
   "agent_provider": "groq",
   "n_queries": 20,
